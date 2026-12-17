@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Enamel Aviary — turn the sun ring, accuse the enameller</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main id="stage">
+  <header id="masthead">
+    <div id="brand">THE ENAMEL<br>AVIARY</div>
+    <h1 id="headline">Turn the sun ring to expose 14 lies — or Master Glazier Voss locks the aviary at dusk</h1>
+    <div id="hud">
+      <span id="timer">3:00</span>
+      <span id="streak">STREAK ×0</span>
+      <span id="lanterns">LANTERNS ●●●●●●</span>
+    </div>
+  </header>
+  <section id="twins">
+    <figure class="twin"><canvas id="left" width="478" height="372"></canvas>
+      <figcaption>HONEST PANEL</figcaption></figure>
+    <div id="centre-counter"><span id="left-count">14</span><span id="left-word">LEFT</span>
+      <span id="found-count">FOUND 0/14</span></div>
+    <figure class="twin"><canvas id="right" width="478" height="372"></canvas>
+      <figcaption>FORGED PANEL — LIES FROZEN AT DAWN</figcaption></figure>
+    <div id="callout-honest">honest lantern sways →</div>
+    <div id="callout-frozen">← lie stays frozen</div>
+  </section>
+  <section id="ring-bar">
+    <span class="ring-end">☀ DAWN</span>
+    <div id="ring-slider" role="slider" aria-label="Turn the sun ring">
+      <div id="ring-ghost"></div><div id="ring-knob">☀</div>
+      <span id="ring-title">TURN THE SUN RING — honest swing, lies frozen</span>
+    </div>
+    <span class="ring-end" id="ring-state">DUSK ☾</span>
+  </section>
+  <section id="accuse-bar">
+    <div id="accuse-label">ACCUSE 1 ENAMELLER<br><b>wrong −45s −2 lanterns · right +60s</b></div>
+    <div id="suspects"></div>
+    <div id="tools">
+      <button data-tool="hint"><b>1</b> Hint −20s</button>
+      <button data-tool="blink"><b>2</b> Blink −30s</button>
+      <button data-tool="pause"><b>3</b> Pause</button>
+    </div>
+  </section>
+  <section id="clue-bar"><span id="clue-title">CLUE LOG</span><div id="clue-log"></div></section>
+  <footer id="scale-strip"></footer>
+  <div id="toast"></div>
+  <div id="overlay" hidden></div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
